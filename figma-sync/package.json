@@ -12,8 +12,13 @@
     "generate:code-connect": "tsx src/generate-code-connect.ts"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
+    "@figma/code-connect": "^2.1.1",
     "tsx": "^4.0.0",
-    "@figma/code-connect": "^1.0.0"
+    "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "@ts-morph/common": {
+      "minimatch": "^11.0.11"
+    }
   }
 }
